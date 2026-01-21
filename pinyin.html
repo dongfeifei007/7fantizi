@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>汉字转拼音-在线中文字转拼音工具-七繁体字</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+<meta name="description" content="七繁体字-在线中文汉字转拼音工具，将输入的汉字转换为带声调和不带声调的拼音字母。">
+<meta name="keywords" content="汉字转拼音">
+<style type="text/css">
+html,body{margin:0;padding:0;}
+h1,h2,h3,h4,h5,h6{margin:0;padding:0;}h1{font-size:1.5rem;float:left;}
+ul,li{margin:0;padding:0;list-style:none;}
+a{text-decoration:none}
+a:hover{color:#69c;text-decoration:underline}
+button{height:2.5em;}button,textarea{font-size:1rem;color:#666;}button{color:#333;cursor:pointer;}
+hr{border-top: 1px solid #8c8b8b;border-bottom: 1px solid #fff;}p{line-height:1.7em;}
+.dhead,.dcrumb,.dbody,.dfoot{clear:both;width:100%;}.dcrumb{font-size:0.875em;padding-top:1em;}
+.dhead{height:4em;line-height:4em;background-color:#69c;color:#fff;}
+.wrap{max-width:800px;text-align:left;margin:0 auto;padding:0 1em;}
+.textbox{width:100%;height:13em;}
+.grey{color:#999;}
+.tips{color:#f60;}
+.mwrap{float:right;}
+.nav{display:inline-block;margin-right:10px;}.mwrap a{color:#fff;text-decoration:none;}.menu{display:none;font-size:2.5em;text-align:right;}
+.dfoot{height:4em;line-height:4em;background-color:#f3f3f3;color:#666;text-align:center;font-size:0.9em;}
+@media (max-width:42em){html,body{font-size:1.1em;}.wrap{margin:0 auto;padding:0;margin:0 0.5em;}.tips{display:block;}.textbox{width:96%;height:12em;}button{margin-bottom:0.5em;}.menu{display:block;}.menu a{display:block;padding-right:0.3em;}.nav{display:none;margin-right:0;padding:0 1em;background-color:#999;border-bottom:1px solid #eee;line-height:2em !important;}.mwrap{position: absolute;right:0;top:0;z-index:9999;}}
+.textbox{border:1px solid #cfdff1;border-radius:6px;padding:3px}
+.textbox:focus{border-color:#69c;box-shadow:0 0 0 2px rgba(102,153,204,.2)}
+button{border:1px solid #cfdff1;border-radius:5px;background:#f5f9ff}
+button:hover{border-color:#69c;background:#e8f1fb}
+#idjf,#idfj{background:#69c;border-color:#69c;color:#fff}
+#idjf:hover,#idfj:hover{background:#4f86c6}
+p button{margin-right:8px;margin-bottom:6px}
+
+</style>
+<script type="text/javascript" src="/static/js/hzpinyin.js"></script>
+</head>
+<body>
+<div class="dhead"><div class="wrap"><h1>汉字转拼音工具</h1>
+<ul class="mwrap"><li class="menu"><a href="#" id="menu">≡</a></li><li class="nav"><a href="/">简繁转换</a></li></ul>
+</div></div>
+<script type="text/javascript">
+var menu=document.getElementById("menu");
+menu.onclick=function(){var n=document.getElementsByClassName("nav"); for(ni=0;ni<n.length;ni++){if(n[ni].style.display==''||n[ni].style.display=='none'){n[ni].style.display='block';}else{n[ni].style.display='none';}} return(false);};
+</script>
+<div class="dcrumb"><div class="wrap"><a href="/">首页</a> &raquo; <a href="/pinyin.html">汉字转拼音</a></div></div>
+<div class="dbody"><div class="wrap">
+<p>汉字转换为拼音，转换结果包含带声调和不带声调的拼音。</p>
+<p><textarea class="textbox"></textarea></p>
+<p><button>汉字转拼音</button> <button>清空</button> <span class="tips">转换结果在下方文本框中显示</span></p>
+<p><textarea class="textbox"></textarea></p>
+<p><button>复制上方带声调拼音</button></p>
+<p><textarea class="textbox"></textarea></p>
+<p><button>复制上方无声调拼音</button></p>
+<p>提示：在最上方的文本框内输入或粘贴中文汉字，点击“汉字转拼音”按钮，在下方的两个文本框中将显示两种拼音，一种为带音调，另一种为不带音调的拼音。转换完成后可以点击文本框下方的“复制”按钮，复制拼音到剪切板，再粘贴到需要使用的地方。</p>
+<hr>
+<p><b>关于拼音和多音字</b></p>
+<p>由于汉字存在不少多音字的情况，比如“了”字在不同的词语或句中就有“le”和“liao”不同的读音，<a href="//www.7fantizi.com/pinyin.html">汉字转拼音工具</a>当前不区分多音字，只返回使用频率高的拼音，如果不符合语境，需要手工修改一下。</p>
+<p>汉语拼音分为声母、韵母和整体认读音节，以及四个声调。</p>
+<p>汉语拼音声母列表（23个）：b p m f d t n l g k h j q x zh ch sh r z c s y w</p>
+<p>汉语拼音韵母列表：</p>
+<p>单韵母（6个）：a o e i u ü</p>
+<p>复韵母（18个）：ai ei ui ao ou iu ie üe er an en in un ün ang eng ing ong</p>
+<p>汉语拼音整体认读音节（16个）：zhi chi shi ri zi ci si yi wu yu ye yue yuan yin yun ying</p>
+</div></div>
+<script type="text/javascript">
+eval(function(p,a,c,k,e,r){e=function(c){return(c<a?'':e(parseInt(c/a)))+((c=c%a)>35?String.fromCharCode(c+29):c.toString(36))};if(!''.replace(/^/,String)){while(c--)r[e(c)]=k[c]||e(c);k=[function(e){return r[e]}];e=function(){return'\\w+'};c=1};while(c--)if(k[c])p=p.replace(new RegExp('\\b'+e(c)+'\\b','g'),k[c]);return p}('4 l=m.v("L");4 9=m.v("M");4 6=l[0];4 7=l[1];4 8=l[2];4 w=N.O(",");4 x=9[0];4 y=9[1];4 z=9[2];4 A=9[3];6.r=5(){6.f()};7.r=5(){7.f()};8.r=5(){8.f()};y.p=5(){6.h=\'\'};z.p=5(){7.B();7.f();m.C(\'D\',\'E\',F)};A.p=5(){8.B();8.f();m.C(\'D\',\'E\',F)};4 q=[\'āáǎà\',\'ōóǒò\',\'ēéěè\',\'īíǐì\',\'ūúǔù\',\'üǖǘǚǜ\',\'ńň\'];4 G=[\'a\',\'o\',\'e\',\'i\',\'u\',\'u\',\'n\'];x.p=5(){4 c=6.h.H();6.h=c;I(c==\'\'){P(\'需要转换的汉字不能为空！\')}J{4 a=\'\';4 b=\'\';4 d=0;s(i=0;i<c.t;i++){d=c.Q(i)-R;I(d<0||d>S){b+=c.K(i,1)+\' \'}J{b+=w[d]+\' \'}}b=b.H();7.h=b;a=b;s(j=0;j<q.t;j++){s(k=0;k<q[j].t;k++){4 e=T U(q[j].K(k,1),\'g\');a=a.V(e,G[j])}}8.h=a}};',58,58,'||||var|function|chs|pinyin1|pinyin2|bs||||||select||value||||ts|document|||onclick|rpyw|onfocus|for|length||getElementsByTagName|pya|trans|clear|cp1|cp2|focus|execCommand|copy|false|null|rpy|trim|if|else|substr|textarea|button|pinyin|split|alert|charCodeAt|19968|20928|new|RegExp|replace'.split('|'),0,{}))
+</script>
+<div class="dfoot" class="grey">Copyright &copy; 2026 七繁体字 <a href="/" class="grey">7fantizi.com</a></div>
+</body>
+</html>
